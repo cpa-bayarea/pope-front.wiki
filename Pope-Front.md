@@ -1,6 +1,7 @@
 # POPE-FRONT
   
-Portal de Pesquisas para o Tribunal de Justiça do Distrito Federal e Territórios (TJDFT)
+Front End do Projeto Portal de Pesquisas para o Tribunal de Justiça do Distrito Federal e Territórios (TJDFT)
+https://github.com/cpa-bayarea/pope/wiki
 
 # Sobre o Projeto
 
