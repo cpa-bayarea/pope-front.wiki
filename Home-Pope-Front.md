@@ -28,6 +28,9 @@ Seguir os passos no site do Yarn: https://yarnpkg.com/pt-BR/
 ## Para instalar as dependências do projeto
 
 ```bash
+
+cd /path/to/project
+
 yarn install
 ```
 
@@ -40,22 +43,3 @@ cd /path/to/project
 yarn
 
 ```
-
-
-
-
-   [Python3]: <https://www.python.org/>
-   [Django]: <https://www.djangoproject.com/>
-   [Bootstrap]: <https://getbootstrap.com/>
-   [Materialize]: <https://materializecss.com/>
-   [Nginx]: <https://www.nginx.com/resources/wiki/>
-   [Postgresql]: <https://www.postgresql.org/>
-   [GitHub]: <https://github.com/cpa-bayarea/pope>
-
-   [PlDb]: <https://github.com/joemccann/dillinger/tree/master/plugins/dropbox/README.md>
-   [PlGh]: <https://github.com/joemccann/dillinger/tree/master/plugins/github/README.md>
-   [PlGd]: <https://github.com/joemccann/dillinger/tree/master/plugins/googledrive/README.md>
-   [PlOd]: <https://github.com/joemccann/dillinger/tree/master/plugins/onedrive/README.md>
-   [PlMe]: <https://github.com/joemccann/dillinger/tree/master/plugins/medium/README.md>
-   [PlGa]: <https://github.com/RahulHP/dillinger/blob/master/plugins/googleanalytics/README.md>
-
