@@ -40,7 +40,7 @@ yarn install
 
 cd /path/to/project
 
-yarn
+yarn start
 
 ```
 
